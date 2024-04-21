@@ -7,7 +7,7 @@ Debian: `apt-get install python-toml`
 
 Arch: `yay -S python-toml`
 
-Red Hat: `yum install python-toml`
+Fedora: `yum install python-toml`
 
 
 ### MacOS 
