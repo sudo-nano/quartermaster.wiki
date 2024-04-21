@@ -29,7 +29,10 @@ If you have a package manager such as `scoop` or `choco`, install `python-toml` 
 `git clone https://github.com/sudo-nano/quartermaster.git`
 
 ## Run
+The following will provide an interactive prompt: 
 ```sh
 cd quartermaster
 python3 main.py
 ```
+
+Runtime arguments, and the ability to use Quartermaster via flags instead of the interactive prompt, will be supported eventually.
