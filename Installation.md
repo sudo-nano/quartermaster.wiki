@@ -1,5 +1,5 @@
 ## Dependencies 
-Quartermaster requires Python 3 and python's `toml` library. Python libraries can be installed with `pip`, but some systems may warn you that this can cause conflicts. In those cases, install packages with your system package manager or in a venv. 
+Quartermaster requires Python 3 and python's `toml` library. Python libraries can be installed with `pip`, but some systems may warn you that this can cause conflicts. In those cases, install packages with your system package manager or in a virtual environment. 
 
 ### Linux 
 
