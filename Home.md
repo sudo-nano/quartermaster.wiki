@@ -5,5 +5,5 @@ Quartermaster is a command line program for managing food logistical calculation
 ### Table of Contents 
 - [Installation](https://github.com/sudo-nano/quartermaster/wiki/Installation)
 - Basic Usage (not written yet)
-- Creating Data Sets (not written yet)
+- [Data Types](https://github.com/sudo-nano/quartermaster/wiki/Data-Types)
 - Planned Features (not written yet)
